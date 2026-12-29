@@ -32,7 +32,7 @@ Then go to **Browse → Extensions** and install the extension(s) you want.
 | NiceOppaiTH | 🇹🇭 Thai | 1.4.8 | ✅ | [niceoppai.net](https://www.niceoppai.net) |
 | MangaNeko | 🇹🇭 Thai | 1.4.2 | ❌ | [manga-neko.com](https://manga-neko.com) |
 | OreManga | 🇹🇭 Thai | 1.4.4 | ✅ | [oremanga.net](https://www.oremanga.net) |
-| DukeToon | 🇹🇭 Thai | 1.4.2 | ✅ | [duketoon.com](https://duketoon.com) |
+| DukeToon | 🇹🇭 Thai | 1.4.3 | ✅ | [sktoon.com](https://sktoon.com) (formerly duketoon.com) |
 
 ---
 
@@ -174,19 +174,21 @@ Reads manga from [oremanga.net](https://www.oremanga.net/) (Thai manga site with
 
 ---
 
-## DukeToon — duketoon.com
+## DukeToon — sktoon.com
 
-Reads Thai-translated manga/manhwa/manhua from [duketoon.com](https://duketoon.com/) (Next.js RSC-based site).
+Reads Thai-translated manga/manhwa/manhua from [sktoon.com](https://sktoon.com/) (the site formerly known as duketoon.com).
 
 ### Features
 - Browse popular manga
 - Latest updates feed
 - Search by title
-- Chapter reader with page images (CDN: nvme.duketoon.com)
+- Chapter list with dates
+- ⚠️ Reading pages is **not supported**: the site now loads images through an encrypted, Turnstile-protected API. Open chapters via WebView instead.
 
 ### Changelog
 
 | Version | Changes |
 |---------|---------|
+| 1.4.3 | Fix browse/search/details/chapters not loading: site moved to sktoon.com and changed its markup; now parses server-rendered HTML. Reader pages are blocked by the site's Turnstile/encryption and show an explanatory error |
 | 1.4.2 | Fix pagination: use `/browse/page/N?sort=...` URL pattern |
 | 1.4.1 | Initial release |
