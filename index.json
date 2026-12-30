@@ -138,5 +138,25 @@
         "versionId": 3
       }
     ]
+  },
+  {
+    "name": "Up-Manga",
+    "pkg": "eu.kanade.tachiyomi.extension.th.upmanga",
+    "apk": "tachiyomi-th.upmanga-v1.4.33-release.apk",
+    "lang": "th",
+    "code": 33,
+    "version": "1.4.33",
+    "nsfw": 1,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "name": "Up-Manga",
+        "lang": "th",
+        "id": "8621253824834634233",
+        "baseUrl": "https://www.up-manga.com",
+        "versionId": 1
+      }
+    ]
   }
 ]

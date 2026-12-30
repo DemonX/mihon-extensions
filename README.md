@@ -33,6 +33,7 @@ Then go to **Browse → Extensions** and install the extension(s) you want.
 | MangaNeko | 🇹🇭 Thai | 1.4.2 | ❌ | [manga-neko.com](https://manga-neko.com) |
 | OreManga | 🇹🇭 Thai | 1.4.4 | ✅ | [oremanga.net](https://www.oremanga.net) |
 | DukeToon | 🇹🇭 Thai | 1.4.3 | ✅ | [sktoon.com](https://sktoon.com) (formerly duketoon.com) |
+| Up-Manga | 🇹🇭 Thai | 1.4.33 | ✅ | [up-manga.com](https://www.up-manga.com) |
 
 ---
 
@@ -192,3 +193,23 @@ Reads Thai-translated manga/manhwa/manhua from [sktoon.com](https://sktoon.com/)
 | 1.4.3 | Fix browse/search/details/chapters not loading: site moved to sktoon.com and changed its markup; now parses server-rendered HTML. Reader pages are blocked by the site's Turnstile/encryption and show an explanatory error |
 | 1.4.2 | Fix pagination: use `/browse/page/N?sort=...` URL pattern |
 | 1.4.1 | Initial release |
+
+---
+
+## Up-Manga — up-manga.com
+
+Reads Thai-translated manga/manhwa/manhua from [up-manga.com](https://www.up-manga.com/) (WordPress, MangaThemesia-based).
+
+### Features
+- Browse popular manga
+- Latest updates feed
+- Search by title (Thai or English)
+- Filters: order, status, type, genre
+- Chapter reader with page images
+- Author / artist, genres, status and Thai chapter dates
+
+### Changelog
+
+| Version | Changes |
+|---------|---------|
+| 1.4.33 | Initial release (MangaThemesia theme; Thai date format, author/artist labels, chapter numbers from `data-num`) |
